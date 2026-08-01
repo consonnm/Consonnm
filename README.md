@@ -1,4 +1,4 @@
-## Hi there 👋 I'm Jinsen Su (苏锦森)
+## Hi there 👋 I'm Jinsen Su 
 
 - 🎓 M.Sc. student in **Artificial Intelligence** at **Xiamen University** — [MAC Lab](https://mac.xmu.edu.cn/), advised by [Prof. Xiawu Zheng](https://zhengxiawu.github.io)
 - 🔬 Research interests: **Multi-Modal Learning · Multimodal Agents**
