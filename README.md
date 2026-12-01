@@ -5,4 +5,4 @@
 - 🥉 ICPC Asia Regional **Bronze Medalist**
 - 💼 Research Intern at **Meituan (LongCat Team)**
 - 🏠 Homepage: **[consonnm.github.io](https://consonnm.github.io)**
-- 📫 Reach me: **consonnm@gmail.com** 
+- 📫 Reach me: **consonnm@gmail.com** / **jinsensu@stu.xmu.edu.cn**
